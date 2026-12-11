@@ -1,0 +1,4 @@
+- insert:
+    - id: github-repos
+      name: 'dsh-plugin-github-repos'
+      config: {}

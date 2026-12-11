@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub 仓库",
+    "description": "为智能体加入三个只读 GitHub 工具：搜索仓库、查看单个仓库详情、读取仓库 README。设置 GITHUB_TOKEN（或该插件行的 config.token）可提高 API 速率上限。关闭插件即可移除这些工具。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "dsh-plugin-github-repos",
+  "version": "0.1.0",
+  "description": "GitHub repository tools for DeepSeek Harness: search repositories, inspect a repository, and read its README.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "github",
+    "repositories"
+  ],
+  "license": "MIT",
+  "author": "yebing137-cmd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yebing137-cmd/dsh-plugin-github-repos.git"
+  },
+  "homepage": "https://github.com/yebing137-cmd/dsh-plugin-github-repos#readme",
+  "bugs": {
+    "url": "https://github.com/yebing137-cmd/dsh-plugin-github-repos/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

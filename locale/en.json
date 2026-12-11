@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub repositories",
+    "description": "Adds three read-only GitHub tools: search repositories, inspect one repository, and read its README. Set GITHUB_TOKEN (or the row's config.token) to raise the API rate limit. Turn the plugin off to remove the tools."
+  }
+}
